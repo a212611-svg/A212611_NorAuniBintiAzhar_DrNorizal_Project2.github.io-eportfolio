@@ -486,6 +486,28 @@
         transition: none;
       }
     }
+      /* Video layout */
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+      }
+      .video {
+        position: relative;
+        padding: 0;
+        background: #101e38;
+      }
+      .video iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      @media (max-width: 700px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
     </style>
   </head>
   <body>
@@ -560,28 +582,20 @@
           <div class="section-head">
             <p class="kicker">Five practical milestones</p>
             <h2>Lab submissions</h2>
-            <p>Each lab introduced a new concept that became part of the final application. Add your YouTube video links and screenshots before submission.</p>
+            <p>Each lab introduced a new concept that became part of the final application. </p>
           </div>
           <div class="grid">
             <article class="card">
-              <a class="video-link" 
+              <div class="video">
                 <iframe
-                                src="https://www.youtube.com/embed/Oa7aAFUR-lE?si=UsCPLdMd-_SboH8l"
-                                title="VSR E-PORTFOLIO: RumahKopi APP SDG 9 MOBILE APPS PROGRAMMING"
-                                loading="lazy"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen>
-                            </iframe>
->
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>Lab 01 · UI Foundation</strong>
-                    <small>Watch demonstration ↗</small>
-                  </div>
-                </div>
-              </a>
+                  src="https://www.youtube.com/embed/Oa7aAFUR-lE?si=UsCPLdMd-_SboH8l"
+                  title="Lab 1 video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Lab 1</span>
                 <h3>Building the interface</h3>
@@ -590,19 +604,20 @@
                   <strong>Reflection</strong>
                   <p>This lab introduced me to declarative UI development. I learned how Columns, Rows, spacing and modifiers affect the appearance of a screen, and how small layout changes improve readability.</p>
                 </div>
-                <div class="card-footer"><a class="small-link" href="YOUR-LAB1-YOUTUBE-LINK">Video ↗</a><a class="small-link" href="YOUR-LAB1-SCREENSHOT-LINK">Screenshot ↗</a></div>
+                <div class="card-footer"><a class="small-link" href="YOUR-LAB1-SCREENSHOT-LINK">Screenshot ↗</a></div>
               </div>
             </article>
             <article class="card">
-              <a class="video-link" href="YOUR-LAB2-YOUTUBE-LINK" rel="noopener" target="_blank">
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>Lab 02 · Interaction</strong>
-                    <small>Watch demonstration ↗</small>
-                  </div>
-                </div>
-              </a>
+              <div class="video">
+                <iframe
+                  src="https://www.youtube.com/embed/VIDEO_ID_LAB2"
+                  title="Lab 2 video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Lab 2</span>
                 <h3>Making the UI interactive</h3>
@@ -611,19 +626,20 @@
                   <strong>Reflection</strong>
                   <p>I learned why state is important in a reactive application. Connecting text fields and buttons to <code>mutableStateOf</code> helped me understand how the screen updates when a user interacts with it.</p>
                 </div>
-                <div class="card-footer"><a class="small-link" href="YOUR-LAB2-YOUTUBE-LINK">Video ↗</a><a class="small-link" href="YOUR-LAB2-SCREENSHOT-LINK">Screenshot ↗</a></div>
+                <div class="card-footer"><a class="small-link" href="YOUR-LAB2-SCREENSHOT-LINK">Screenshot ↗</a></div>
               </div>
             </article>
             <article class="card">
-              <a class="video-link" href="YOUR-LAB3-YOUTUBE-LINK" rel="noopener" target="_blank">
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>Lab 03 · Material Design</strong>
-                    <small>Watch demonstration ↗</small>
-                  </div>
-                </div>
-              </a>
+              <div class="video">
+                <iframe
+                  src="https://www.youtube.com/embed/VIDEO_ID_LAB3"
+                  title="Lab 3 video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Lab 3</span>
                 <h3>Consistent visual design</h3>
@@ -632,19 +648,20 @@
                   <strong>Reflection</strong>
                   <p>I realised that a functional application also needs a clear and consistent design. MaterialTheme and reusable components made the interface more organised and easier to improve across screens.</p>
                 </div>
-                <div class="card-footer"><a class="small-link" href="YOUR-LAB3-YOUTUBE-LINK">Video ↗</a><a class="small-link" href="YOUR-LAB3-SCREENSHOT-LINK">Screenshot ↗</a></div>
+                <div class="card-footer"><a class="small-link" href="YOUR-LAB3-SCREENSHOT-LINK">Screenshot ↗</a></div>
               </div>
             </article>
             <article class="card">
-              <a class="video-link" href="YOUR-LAB4-YOUTUBE-LINK" rel="noopener" target="_blank">
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>Lab 04 · Navigation</strong>
-                    <small>Watch demonstration ↗</small>
-                  </div>
-                </div>
-              </a>
+              <div class="video">
+                <iframe
+                  src="https://www.youtube.com/embed/VIDEO_ID_LAB4"
+                  title="Lab 4 video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Lab 4</span>
                 <h3>Connecting screens</h3>
@@ -653,19 +670,20 @@
                   <strong>Reflection</strong>
                   <p>Managing navigation was more challenging than creating individual screens. By using a NavHost and shared ViewModel, I understood how information can move between screens without losing the current UI state.</p>
                 </div>
-                <div class="card-footer"><a class="small-link" href="YOUR-LAB4-YOUTUBE-LINK">Video ↗</a><a class="small-link" href="YOUR-LAB4-SCREENSHOT-LINK">Screenshot ↗</a></div>
+                <div class="card-footer"><a class="small-link" href="YOUR-LAB4-SCREENSHOT-LINK">Screenshot ↗</a></div>
               </div>
             </article>
             <article class="card">
-              <a class="video-link" href="YOUR-LAB5-YOUTUBE-LINK" rel="noopener" target="_blank">
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>Lab 05 · Room Database</strong>
-                    <small>Watch demonstration ↗</small>
-                  </div>
-                </div>
-              </a>
+              <div class="video">
+                <iframe
+                  src="https://www.youtube.com/embed/VIDEO_ID_LAB5"
+                  title="Lab 5 video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Lab 5</span>
                 <h3>Saving data locally</h3>
@@ -674,7 +692,7 @@
                   <strong>Reflection</strong>
                   <p>This lab helped me understand the difference between temporary state and persistent storage. Testing the cart after reopening the app showed why Room is valuable, while Repository and DAO layers made the data flow easier to explain.</p>
                 </div>
-                <div class="card-footer"><a class="small-link" href="YOUR-LAB5-YOUTUBE-LINK">Video ↗</a><a class="small-link" href="YOUR-LAB5-SCREENSHOT-LINK">Screenshot ↗</a></div>
+                <div class="card-footer"><a class="small-link" href="YOUR-LAB5-SCREENSHOT-LINK">Screenshot ↗</a></div>
               </div>
             </article>
           </div>
@@ -689,15 +707,16 @@
           </div>
           <div class="two-col">
             <article class="card">
-              <a class="video-link" href="YOUR-PROJECT1-YOUTUBE-LINK" rel="noopener" target="_blank">
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>PROJECT 01 · RumahKopi</strong>
-                    <small>View project VSR ↗</small>
-                  </div>
-                </div>
-              </a>
+              <div class="video">
+                <iframe
+                  src="https://www.youtube.com/embed/VIDEO_ID_PROJECT1"
+                  title="Project 1 VSR video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Jetpack Compose · SDG 9</span>
                 <h3>RumahKopi: Digital Coffee Shop Application</h3>
@@ -708,19 +727,20 @@
                   <strong>Lessons learned</strong>
                   <p>Project 1 taught me how to connect separate screens into a complete user journey. I improved my understanding of navigation routes, reusable UI components and sharing cart or review information through ViewModel state.</p>
                 </div>
-                <div class="card-footer"><a class="button dark" href="YOUR-PROJECT1-GITHUB-LINK" rel="noopener" target="_blank">GitHub repository ↗</a><a class="small-link" href="YOUR-PROJECT1-YOUTUBE-LINK">VSR video ↗</a><a class="small-link" href="YOUR-PROJECT1-SCREENSHOT-LINK">Screenshots ↗</a></div>
+                <div class="card-footer"><a class="button dark" href="YOUR-PROJECT1-GITHUB-LINK" rel="noopener" target="_blank">GitHub repository ↗</a><a class="small-link" href="YOUR-PROJECT1-SCREENSHOT-LINK">Screenshots ↗</a></div>
               </div>
             </article>
             <article class="card">
-              <a class="video-link" href="YOUR-PROJECT2-YOUTUBE-LINK" rel="noopener" target="_blank">
-                <div class="video">
-                  <div>
-                    <div class="play">▶</div>
-                    <strong>PROJECT 02 · RumahKopi Advanced</strong>
-                    <small>View project VSR ↗</small>
-                  </div>
-                </div>
-              </a>
+              <div class="video">
+                <iframe
+                  src="https://www.youtube.com/embed/VIDEO_ID_PROJECT2"
+                  title="Project 2 VSR video"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen>
+                </iframe>
+              </div>
               <div class="card-content">
                 <span class="tag">Room · Firebase · Retrofit · Location</span>
                 <h3>RumahKopi: Connected and Persistent Mobile App</h3>
@@ -731,7 +751,7 @@
                   <strong>Lessons learned</strong>
                   <p>Project 2 showed me how an Android app communicates with different data sources. I learned to separate UI, ViewModel and Repository responsibilities, handle asynchronous API responses and location permissions, and troubleshoot map tile access issues.</p>
                 </div>
-                <div class="card-footer"><a class="button dark" href="YOUR-PROJECT2-GITHUB-LINK" rel="noopener" target="_blank">GitHub repository ↗</a><a class="small-link" href="YOUR-PROJECT2-YOUTUBE-LINK">VSR video ↗</a><a class="small-link" href="YOUR-PROJECT2-SCREENSHOT-LINK">Screenshots ↗</a></div>
+                <div class="card-footer"><a class="button dark" href="YOUR-PROJECT2-GITHUB-LINK" rel="noopener" target="_blank">GitHub repository ↗</a><a class="small-link" href="YOUR-PROJECT2-SCREENSHOT-LINK">Screenshots ↗</a></div>
               </div>
             </article>
           </div>
@@ -828,6 +848,16 @@
               <h3>AI assistance acknowledgement</h3>
               <p>I used Microsoft Copilot as a learning assistant to help explain Android concepts, troubleshoot Kotlin and Gradle issues, discuss Room/Firebase/API integration and refine written portfolio content. I reviewed the suggested code and tested the application features in Android Studio. This portfolio layout was also prepared with AI assistance and customised for my coursework.</p>
             </div>
+          </div>
+          <div class="todo">
+            <h3>Before submitting</h3>
+            <ul>
+              <li>Replace every <code>VIDEO_ID_...</code> with your YouTube video ID and every <code>YOUR-...-LINK</code> with your screenshot or GitHub URL.</li>
+              <li>Upload all Lab 1–5 and Project 1–2 videos to YouTube as Unlisted.</li>
+              <li>Check that every link opens and each screenshot is clear and labelled.</li>
+              <li>Update any project claims if the final tested implementation changes.</li>
+              <li>Add your GitHub folder/repository links and publish the portfolio on GitHub Pages.</li>
+            </ul>
           </div>
         </div>
       </section>
